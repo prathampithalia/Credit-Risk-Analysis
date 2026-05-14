@@ -1,0 +1,5 @@
+Model,Accuracy,ROC-AUC,F1 (weighted),Precision (weighted),Recall (weighted)
+XGBoost,0.6476,0.7141,0.648,0.6485,0.6476
+Extra Trees,0.619,0.6719,0.615,0.615,0.619
+Random Forest,0.6476,0.663,0.641,0.6442,0.6476
+Decision Tree,0.5524,0.5586,0.5533,0.5664,0.5524
